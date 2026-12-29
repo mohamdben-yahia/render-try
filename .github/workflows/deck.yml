@@ -1,0 +1,31 @@
+name: Tape transport visual regression
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: true
+      matrix:
+        segment: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install --quiet bpy==4.3.0 'numpy<2' Pillow
+      - name: Exercise camera cuts, animation and Cycles exposure
+        run: |
+          first=$((18 * ${{ matrix.segment }}))
+          frames=$(seq "$first" $((first + 17)))
+          python deck.py -- $frames
+          python verify_deck.py $frames
+      - uses: actions/upload-artifact@v4
+        with:
+          name: deck-${{ matrix.segment }}
+          path: frames/*.png
+          retention-days: 1
