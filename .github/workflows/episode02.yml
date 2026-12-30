@@ -1,21 +1,32 @@
-name: Episode 02
+name: Episode 02 - Three.js
 on:
   push:
     branches: [production/episode-02]
-    paths: ['episode02/**','.github/workflows/episode02.yml']
+    paths: ['episode02/portrait.*','episode02/plan.json','episode02/render.mjs','episode02/detail_kit.js','.github/workflows/episode02.yml']
 permissions:
   contents: read
 jobs:
-  pilot:
+  animate:
     runs-on: ubuntu-24.04
-    timeout-minutes: 8
+    timeout-minutes: 85
+    strategy:
+      fail-fast: false
+      matrix:
+        slice: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - run: cd episode02 && npm ci --ignore-scripts && node render.mjs
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          cd episode02 && npm ci --ignore-scripts
+      - name: Render frames
+        run: cd episode02 && node render.mjs ${{ matrix.slice }}
       - uses: actions/upload-artifact@v4
         with:
-          name: camera-test
-          path: episode02/preview*.jpg
-          retention-days: 1
+          name: rush-${{ matrix.slice }}
+          path: episode02/slice*.mp4
+          if-no-files-found: error
+          retention-days: 7
