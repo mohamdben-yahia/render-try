@@ -28,12 +28,16 @@ const {spawn}=await import('node:child_process')
 const {once}=await import('node:events')
 const ff=slice<0?null:spawn('ffmpeg',['-loglevel','error','-y','-f','image2pipe','-framerate','30','-c:v','png','-i','-','-c:v','libx264','-preset','fast','-crf','15','-pix_fmt','yuv420p','take'+slice+'.mp4'],{stdio:['pipe','inherit','inherit']})
 const done=ff&&once(ff,'exit')
-const list=ff?Array.from({length:90},(_,i)=>90*slice+i):process.argv.slice(3).map(Number)
+const list=ff?Array.from({length:45},(_,i)=>45*slice+i):process.argv.slice(3).map(Number)
 for(const f of list){
  const data=await page.evaluate(f=>{window.renderAt(f);const c=document.querySelector('canvas');if(c.width!==1920||c.height!==1080)throw Error('resolution');return c.toDataURL('image/png').split(',')[1]},f)
  const b=Buffer.from(data,'base64')
  if(!ff)fs.writeFileSync('/tmp/bus-test'+f+'.png',b)
- else if(!ff.stdin.write(b))await once(ff,'drain')
+ else if(!ff.stdin.write(b)){
+   const timer=setTimeout(()=>{console.error('No encoder progress',f);process.exit(1)},60000)
+   await once(ff.stdin,'drain')
+   clearTimeout(timer)
+ }
  if(f%10===0)console.log(f,new Date())
 }
 if(ff){ff.stdin.end();if((await done)[0])throw Error('encode')}
