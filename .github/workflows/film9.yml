@@ -1,0 +1,74 @@
+name: Episode 02 - Full film V9 - 1080p30
+on:
+  push:
+    branches: [production/episode-02]
+    paths: ['episode02/film9/**','.github/workflows/film9.yml']
+permissions:
+  contents: read
+jobs:
+  animate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix:
+        slice: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79]
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          cd episode02 && npm ci --ignore-scripts
+      - name: Render frames
+        run: cd episode02 && node film9/render.mjs ${{ matrix.slice }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rush-${{ matrix.slice }}
+          path: episode02/slice*.mp4
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 0
+          overwrite: true
+
+  master:
+    needs: animate
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: rush-*
+          merge-multiple: true
+          path: episode02/rushes
+      - name: Assemble, caption and verify all 24604 frames
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          cd episode02
+          python3 - <<'PYTHON'
+          from master import master
+          import json
+          plan=json.load(open('plan.json'))
+          assert len(plan)==126 and sum(r['frames'] for r in plan)==24604
+          master(24604,parts=80)
+          PYTHON
+          mkdir delivery
+          cp -R youtube/* *.srt chapitres.txt review.jpg delivery/
+          mv episode-02.mp4 delivery/Episode-02-V9.mp4
+          cd delivery
+          ffmpeg -v error -xerror -i Episode-02-V9.mp4 -f null -
+          sha256sum Episode-02-V9.mp4 > SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Episode-02-V9
+          path: episode02/delivery/
+          compression-level: 0
+          retention-days: 14
+          if-no-files-found: error
+          overwrite: true
