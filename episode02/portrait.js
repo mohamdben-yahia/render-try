@@ -1,9 +1,9 @@
 import * as T from 'three'
 import {makeTex,makeBumpTex,makeKnitTex,makeDenimTex,makeSeatFabricTex,rbox} from './detail_kit.js'
 import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js'
-const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true})
+const R=new T.WebGLRenderer({antialias:false,preserveDrawingBuffer:true})
 document.body.appendChild(R.domElement)
-R.setSize(1280,720);R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=.87
+R.setSize(1920,1080);R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=.87
 R.shadowMap.enabled=true;R.shadowMap.type=T.PCFShadowMap
 const scene=new T.Scene(), cam=new T.PerspectiveCamera(33,16/9,.1,90)
 scene.environment=new T.PMREMGenerator(R).fromScene(new RoomEnvironment()).texture;scene.environmentIntensity=.235
@@ -39,23 +39,23 @@ const plaid=mat(0xffffff,.82,0,{map:makeTex(128,128,c=>{c.fillStyle='#f3dcc3';c.
 function groom(h,H,old){
  const fibres=[],tones=[],coat=group(h)
  function tuft(points,r,index,loose=.5){
- const c=new T.CatmullRomCurve3(points.map(p=>V(...p))),N=16,P=c.getSpacedPoints(N),F=c.computeFrenetFrames(N,false)
+ const c=new T.CatmullRomCurve3(points.map(p=>V(...p))),N=23,P=c.getSpacedPoints(N),F=c.computeFrenetFrames(N,false)
  let twist=(rand()-.5)*2.4,offset=rand()*6,paint=H[index%4].clone()
- paint.color.multiplyScalar(.76+.49*rand());paint.roughness=.59;paint.vertexColors=true
+ paint.color.multiplyScalar(.76+.49*rand());paint.roughness=.51;paint.vertexColors=true
  function point(u,v,lift=0){
  let i=Math.round(v*N),a=2*PI*u+twist*v+.178*sin(v*6+offset)
  let w=r*(.004+pow(sin(PI*(v**.86)),.78))*(1+.051*sin(a*9+v*3)+.026*cos(a*18+v*3))
  return P[i].clone().addScaledVector(F.normals[i],(w+lift)*cos(a)).addScaledVector(F.binormals[i],(.79*w+lift)*sin(a))}
- grid(coat,paint,19,N,(u,v)=>{
+ grid(coat,paint,26,N,(u,v)=>{
  let b=.751+.16*cos(69*u+v*4)+.09*sin(117*u)+.12*sin(v*PI)
  return [...point(u,v).toArray(),new T.Color(b,b,b)]})
  for(let i=0;i<60;i++){
- let u=rand(),lift=.001+rand()**5*r*loose,k=rand()-.5,phase=rand()*6
+ let u=rand(),lift=.001+rand()**4*r*loose*1.24,k=rand()-.5,phase=rand()*6
  let col=paint.color.clone().multiplyScalar(.25+1.34*rand())
  let prev
  for(let j=0;j<=N;j++){
  let v=j/N,q=point(u+.033*sin(v*4+phase),v,lift*sin(v*PI))
- q.y+=loose*k*.066*v*v;q.x+=lift*k*v;q.z+=.008*sin(v*12+phase)*sin(v*PI)
+ q.y+=loose*k*.109*v*v;q.x+=lift*k*v;q.z+=.008*sin(v*12+phase)*sin(v*PI)
  if(prev){fibres.push(...prev.toArray(),...q.toArray());tones.push(...col.toArray(),...col.toArray())}prev=q}
  }}
  ell(coat,H[0],0,.476,-.255,.922,.818,.894)
@@ -96,15 +96,21 @@ function groom(h,H,old){
  let b=rand()-.5,k=rand()-.5
  tuft(p.map(([x,y,z],m)=>[x+.117*b+.042*rand(),y+b*.219+.032*rand(),z+.24*k+.073*sin(m+j)]),(.059+.087*rand())*(i===11?.55:1),i+j,.92)}
  }
+ // Wisps crossing the part, temples and fringe soften the silhouette.
+ for(let j=0;j<18;j++){
+ let t=j/17,b=rand()
+ if(old)tuft([[-.382,.833+.195*t,.58],[-.702,.757+.206*t,.49],[-.931,.497+.22*t,-.063],[-.786,.151+.27*b,-.617]],.029+.042*b,j,.46)
+ else tuft([[.452,.722+.243*t,.58],[.152,.689+.27*b,.858],[-.469,.658+.24*t,.879],[-.895,.435+.53*b,.563],[-1.026-.183*b,.65+.388*t,.315]],.032+.045*b,j,.76)
+ }
  const geom=new T.BufferGeometry()
  geom.setAttribute('position',new T.Float32BufferAttribute(fibres,3));geom.setAttribute('color',new T.Float32BufferAttribute(tones,3))
- coat.add(new T.LineSegments(geom,new T.LineBasicMaterial({vertexColors:true,transparent:true,opacity:.44,depthWrite:false})))
+ coat.add(new T.LineSegments(geom,new T.LineBasicMaterial({vertexColors:true,transparent:true,opacity:.39,depthWrite:false})))
  return coat
 }
 function actor(old){
  let root=group(scene),body=group(root),h=group(body),wool=old?knit:blue,H=old?grey:hair,eyes=[]
  const gaussian=(x,a)=>exp(-(x*x)/(a*a)),width=old?.856:.858
- const base=new T.Color(old?0xd89978:0xe0977a)
+ const base=new T.Color(old?0xd89b7e:0xe79b7d)
  function surface(u,v){
  let y=2.42*v-1.21,a=(u-.5)*PI*2,f=max(0,cos(a)),r=pow(max(0,1-pow(abs(y/1.21),2.99)),.409)
  let jaw=S(.056,1.245,-y),x=width*r*sin(a)*(1-(old?.147:.196)*jaw),X=abs(x)
@@ -122,7 +128,16 @@ function actor(old){
  if(old) col.multiplyScalar(1-.125*G(.217-.367*(y+.32),-.463,.037,.163)-.21*G(0,-.49,.341,.141))
  col.multiplyScalar(1+.021*sin(162*x+27*y)*cos(123*y))
  return [x,y,d,col]}
- grid(h,mat(0xffffff,.608,0,{vertexColors:true,bumpMap:makeBumpTex(256,256,.86,4,2,'skin'),bumpScale:.01}),208,144,surface)
+ const faceMesh=grid(h,mat(0xffffff,.671,0,{vertexColors:true,bumpMap:makeBumpTex(256,256,.86,4,2,'skin'),bumpScale:.01}),208,144,surface)
+ const g=faceMesh.geometry,verts=g.attributes.position
+ const lowerJaw=verts.clone(),cheek=verts.clone()
+ for(let n=0;n<verts.count;n++){
+ const x=verts.getX(n),y=verts.getY(n),z=verts.getZ(n)
+ const open=S(.47,.925,-y)*S(-.15,.58,z)
+ lowerJaw.setXYZ(n,x,y-.108*open,z-.027*open)
+ const lift=exp(-(((abs(x)-.407)/.256)**2+((y+.282)/.246)**2))*S(.01,.41,z)
+ cheek.setXYZ(n,x+.019*lift*Math.sign(x),y+.058*lift,z+.04*lift)}
+ g.morphAttributes.position=[lowerJaw,cheek];faceMesh.updateMorphTargets()
  let dots=[]
  for(let i=0;i<(old?265:1394);i++){
  let a=(rand()-.5)*.54,y=-.369-rand()*.771
@@ -130,7 +145,7 @@ function actor(old){
  if(abs(x)<.28&&y>-.81||y>-.366- .341*(1-abs(x)/.8))continue
  dots.push(x,b,z+.001,x+.005*Math.sign(x),b-.007-rand()*.012,z+.007)}
  let geo=new T.BufferGeometry();geo.setAttribute('position',new T.Float32BufferAttribute(dots,3))
- h.add(new T.LineSegments(geo,new T.LineBasicMaterial({color:0x381717,transparent:true,opacity:.341})))
+ const beard=new T.LineSegments(geo,new T.LineBasicMaterial({color:0x381717,transparent:true,opacity:.309}));h.add(beard)
  ell(body,neck,0,-1.198,-.045,.411,.761,.471)
  for(let s of [-1,1]){
  let ear=group(h,s*.867,-.075,-.014);ear.rotation.y=s*.876;ear.scale.setScalar(old?1.201:1.089)
@@ -191,7 +206,7 @@ function actor(old){
  }
  if(old)sweep(h,frame,[[-.091,-.015,1.109],[0,.032,1.148],[.091,-.015,1.109]],.017)
  let mouth=group(h,0,-.604,.971)
- mouth.visible=!old
+ if(old)mouth.position.set(0,-.671,1.023)
  const lips=[[ -.283,-.045,-.051],[-.194,.014,-.018],[-.066,.017,.007],[.124,.008,-.002],[.281,-.051,-.053]]
  const jaw=lips.map(([x,y,z])=>[x,-.074+.011*cos(x*11),z])
  const upper=new T.CatmullRomCurve3(lips.map(p=>V(...p))),lower=new T.CatmullRomCurve3(jaw.map(p=>V(...p)))
@@ -199,6 +214,15 @@ function actor(old){
  sweep(mouth,ivory,lips.map(([x,y,z])=>[x*.86,y-.011,z+.006]),.014,true)
  sweep(mouth,lip,lips,.022,true);sweep(mouth,rose,jaw,.027,true)
  const coat=groom(h,H,old)
+ function expression(open,smile,width){
+   faceMesh.morphTargetInfluences[0]=open
+   faceMesh.morphTargetInfluences[1]=smile
+   beard.position.y=-.07*open
+   mouth.position.y=(old?-.677:-.601)-.037*open+.037*smile
+   mouth.scale.set(width,.274+1.482*open,1)
+   mouth.rotation.z=smile*.061
+ }
+
  // Torso panels follow an elliptical chest, with ribbing running along the opening.
  let arms=[]
  const cloth=old?knit:blue
@@ -293,7 +317,7 @@ function actor(old){
  box(bag,brass,0,-.052,.372,.312,.248,.075)
  ell(bag,frame,0,-.045,.421,.057,.047,.019)
  sweep(bag,frame,[[-.339,.672,0],[-.265,.94,0],[.265,.94,0],[.339,.672,0]],.071)
- return {coat,body,root,h,eyes,mouth,bag,arms}
+ return {expression,coat,body,root,h,eyes,mouth,bag,arms}
 }
 const prof=actor(true),kid=actor(false)
 const sweat=group(kid.h,.646,-.175,.548)
@@ -458,8 +482,8 @@ key.castShadow=true;key.shadow.mapSize.set(1024,1024)
 Object.assign(key.shadow.camera,{left:-5,right:5,top:4,bottom:-6,near:.1,far:18})
 key.shadow.normalBias=.013;key.shadow.bias=-.00022;key.shadow.radius=13
 light(4,3,4,0xe3d8fa,.445);light(4,2,-3,0xffc79f,1.61);light(-4,1,-4,0xffdb9f,3.87);light(-5,1,-2,0xffdaac,1.04);light(2,2,-5,0xffdac0,1.45)
-const rt=new T.WebGLRenderTarget(1280,720,{type:T.HalfFloatType,samples:0})
-rt.depthTexture=new T.DepthTexture(1280,720)
+const rt=new T.WebGLRenderTarget(1920,1080,{type:T.HalfFloatType,samples:0})
+rt.depthTexture=new T.DepthTexture(1920,1080)
 const post=new T.Scene(),flat=new T.OrthographicCamera(-1,1,1,-1,0,1)
 const lens=new T.ShaderMaterial({uniforms:{source:{value:rt.texture},depth:{value:rt.depthTexture},focus:{value:7},span:{value:2}},
 vertexShader:'varying vec2 v;void main(){v=uv;gl_Position=vec4(position.xy,0.,1.);}',
@@ -554,12 +578,16 @@ for(let j=0;j<10;j++){
 
 let previous=-1
 window.renderAt=(r,frame)=>{
- const i=r.id,t=frame/15,u=frame/r.frames,k=r.kind,ch=r.ch
+ const i=r.id,t=frame/30,u=frame/r.frames,k=r.kind,ch=r.ch
  const insert='WDT'.includes(k),theater=ch>=8&&i<123,schoolDay=ch>=3&&ch<8,paused=k==='F'||(i>=116&&i<=119)
  const clock=k==='W',puppet=k==='K',teach=k==='P',pair=k==='G'||k==='F',face=k==='C'
  if(i!==previous){if(insert)updateCard(r);previous=i}
  const x=i%2?1:-1,pan=S(0,1,u),rise=sin(PI*u),beat=sin(t*3.13+i)
- const phase=paused?2.22:t+i*.73,breath=sin(phase*3),talk=abs(sin(t*13)*cos(t*6))
+ const phase=paused?2.22:t+i*.73,breath=sin(phase*2.59)
+ const talk=(r.speech?.[frame]||0)/255
+ const hit=S(.185,.291,u)-S(.38,.665,u),turn=S(.21,.463,u)-S(.714,.92,u)
+ const gesture=sin(PI*S(.141,.633,u)),beat2=sin(phase*1.32+.51)
+ const smile=[5,7,9,21,27,40,46,48,59,61,74,78,88,95,97,106,110,122,125].includes(i)?(.32+.64*turn):0
  school.visible=schoolDay;bus.visible=!schoolDay&&!theater;stage.visible=theater
  inserts.visible=insert;bird.visible=puppet||theater&&pair
  kid.root.visible=!insert&&!teach&&!puppet
@@ -571,33 +599,55 @@ window.renderAt=(r,frame)=>{
  sweat.scale.setScalar(S(.18,.42,u));sweat.position.y=-.135-.179*pan
  const freeze=paused&&ch===10
  const fright=face||paused||ch===6
- const approach=(i===12||i===4)?1-S(0,.78,u):0
- prof.root.position.set(-1.43+.062*breath,.256+.037*breath,.19-5*approach)
- prof.body.rotation.set(.078+.065*rise,teach?.316+.152*breath:.751,-.079+.031*breath)
- prof.h.rotation.set(.066+.052*sin(phase*3),.11+.12*sin(phase*1.471),.042*breath)
- for(let j=0;j<2;j++)legs[j].rotation.x=(j?1:-1)*.318*sin(phase*7)*approach
- prof.bag.position.y=-4.132+.056*breath
- for(let a of prof.arms)a.position.y=-1.922+.056*breath
+ const crossing=[4,12,31,36,123].includes(i)
+ const approach=crossing?1-S(0,.746,u):0
+ const walking=crossing?1-S(.528,.758,u):0
+ const stride=sin(6.38*t)*walking
+ const speech=r.role==='Rivière'?talk:0
+ const nod=paused?0:.052*beat2+.157*hit+.036*speech
+ const sway=paused?0:.081*turn*x+.049*stride
+ prof.root.position.set(-1.43+.051*breath+.132*stride,.256+.025*breath+.092*abs(stride)-.157*turn,.19-4.18*approach+.151*turn)
+ prof.body.rotation.set(.074+.111*turn+.035*stride,teach?.291+.126*beat2+.147*turn:.721+sway,-.045-.096*turn+.042*stride)
+ prof.h.rotation.set(.061+nod,.12+.162*beat2+.117*turn,.057*breath-.073*hit)
+ prof.expression(speech*.877,.48*smile,.893+.119*speech)
+ for(let j=0;j<2;j++)legs[j].rotation.x=(j?1:-1)*.351*stride
+ const carry=.042*breath+.177*gesture+.061*stride
+ prof.bag.position.y=-4.132+carry
+ prof.bag.rotation.z=.049*stride+.023*beat2
+ prof.arms.forEach((a,j)=>{a.position.y=-1.922+carry+(j?1:-1)*prof.bag.rotation.z*.59
+ a.rotation.x=prof.bag.visible?0:-(j===i%2?.355:.095)*gesture
+ a.rotation.z=prof.bag.visible?0:(j?1:-1)*.228*turn})
  const b=freeze?0:beat,head=freeze?0:sin(t*1.568+i),bounce=(i===5||i===14||i===124)?.275*max(0,sin(t*4))**4:0
  kid.root.position.set(1.49,-.33+.031*b+bounce,.077)
- kid.body.rotation.set(.046*b,-.239+.05*head,.042*head)
- kid.h.rotation.set(.095*b-.052,.19*head-(pair?.481:.019),.06*head)
- kid.mouth.scale.set(.9+.052*b,.27+(fright?.921:.163)+.16*b+(r.role==='Toi'?talk:0),1)
- kid.coat.rotation.z=.012*b;prof.coat.position.y=.009*breath
+ const flinch=freeze?0:fright?hit:.24*hit
+ const speak=r.role==='Toi'?talk:0
+ kid.body.rotation.set(.026*b-.143*flinch+.07*gesture,-.213+.061*head-.108*turn,.033*head-.071*flinch)
+ kid.body.position.y=.027*b+.074*flinch
+ kid.arms.forEach((a,j)=>{
+   a.position.y=-1.922+.041*b+.085*flinch
+   a.rotation.x=freeze?0:-.13*gesture-(j===i%2?.381:.086)*(speak*.18+turn)
+   a.rotation.z=(j?1:-1)*(.079*turn+.099*flinch)
+   a.rotation.y=(j?1:-1)*.131*gesture
+ })
+ kid.h.rotation.set(.054*b-.034+.083*hit+.031*speak-.169*flinch,.127*head-(pair?.31+.182*turn:.071*x+.144*turn),.045*head+.091*flinch-.064*smile)
+ kid.h.position.set(.069*x*flinch,-.056*flinch,-.137*flinch)
+ kid.expression(min(1,.032+(fright?.37:.045)+.32*flinch+.864*speak),smile,.867+.19*smile+.082*b-.097*speak)
+ kid.coat.rotation.z=.018*b+.038*flinch;prof.coat.position.y=.009*breath+.018*stride;kid.coat.position.y=.034*bounce+.019*flinch
  for(let a of [kid,prof]){
  const old=a===prof
  const blink=old&&paused||freeze?1:S(0,.115,abs(((t+.287*i+(old?.54:0))%3.04)-1.546))
+ if(!a.root.visible)continue
  for(let {gaze,s,lids,brow} of a.eyes){
  lids.forEach(f=>f(blink*(old?.795:fright?1.045:.824)))
  gaze.position.z=-.056*(1-blink)
- gaze.rotation.y=(old?.178:pair?-.331:-.106+.123*head)-s*.324
- gaze.rotation.x=old?.162:pair?-.172:.051+.093*b
- brow.rotation.z=s*(old?.192:fright?-.389:-.095+.162*b)
- brow.position.y=old?.238+.028*breath:.253+.049*b+(fright?.042:0)}}
+ gaze.rotation.y=(old?(pair?.21:.046):pair?-.252:-.074+.091*head+.107*x*(S(.138,.164,u)-S(.38,.42,u)))-s*.268
+ gaze.rotation.x=old?(pair?.142:.047):pair?-.152:.042+.077*b
+ brow.rotation.z=s*(old?.192:fright?-.389:-.08+.097*b+.161*smile)
+ brow.position.y=old?.238+.028*breath:.263+.037*b+.054*flinch+.033*s*turn+(fright?.042:0)}}
  const z=theater?-.5:.35
  bird.position.set(puppet?.054:-1.354,-.035+.116*beat,z)
  bird.rotation.set(.067*beat,.28*sin(2*t+i),.137*sin(4*t))
- bill.rotation.x=.64*talk;bill.position.y=-.121-.139*talk
+ bill.rotation.x=.74*talk;bill.position.y=-.121-.139*talk
  cup.position.set(-.668,-.88,1.337);cup.rotation.z=-.684
  chalk.rotation.y=.137*t
  pointer.rotation.z=-t*1.23
@@ -647,11 +697,12 @@ window.renderAt=(r,frame)=>{
  else if(puppet){dist=6.61+.61*sin(i)-.739*pan;height=-.246;angle=x*(.35-.637*pan)}
  else if(pair){dist=12.23-3.112*pan;height=-1.081+.486*pan;angle=x*(.18-.332*pan)}
  else{at=teach?-1.42:1.49;dist=(face?6.272:8.38)+.618*cos(i)-1.076*pan;angle=(teach?.264:-.214)+x*(.267-.438*pan);height=(teach?-.327:-.808)+pan*.234}
- if(k==='F'&&ch<3){at=.26;dist=8.86;height=-.386;angle=-.417+.814*pan}
+ if(k==='F'&&ch<3){at=.26;dist=9.64;height=-.586;angle=-.313+.644*pan;cup.position.y=-1.296;cup.position.x=-.619}
  if(trick.visible||thumb.visible||slips.visible){at=.062;dist=9.826-.95*pan;angle=x*(.21-.412*pan);height=-.465}
  if(shadow.visible){at=.093;dist=10.416-1.92*pan;angle=x*(.093-.136*pan);height=-.497}
- if(ears.visible&&kid.root.visible)height+=.218
-  if(thumb.visible&&kid.root.visible){kid.arms[0].rotation.x=-.28;thumb.position.y-=1.351;thumb.position.x=.423;thumb.position.z=1.271}
+ if(ears.visible&&kid.root.visible){height+=.334;dist+=.732}
+  if(thumb.visible&&kid.root.visible){kid.arms[0].rotation.x=-.28;thumb.position.y-=1.51;thumb.position.x=.169;thumb.position.z=1.118}
+ kid.arms[0].visible=!thumb.visible
  if(thumb.visible&&!kid.root.visible)thumb.visible=false
  cam.position.set(at+dist*sin(angle),height+.22+cos(i)*.449,dist*cos(angle))
  cam.lookAt(at+.171*x*(pan-.5),height,0)
@@ -660,5 +711,16 @@ window.renderAt=(r,frame)=>{
  key.intensity=theater?2.277:1.626
  lens.uniforms.focus.value=dist-(insert?1.88:.714)
  lens.uniforms.span.value=insert?.48:pair?1.52:.77
+ if(paused&&ch<3)prof.h.rotation.set(.31,.24,-.12)
+ if(paused&&ch<8){
+   prof.body.rotation.set(.121,.67,-.088);prof.root.position.set(-1.43,.256,.19)
+   prof.h.rotation.set(.23,.213,-.084);prof.bag.position.y=-4.13;prof.bag.rotation.z=0
+   prof.arms.forEach(a=>{a.position.y=-1.922;a.rotation.set(0,0,0)})
+   prof.eyes.forEach(eye=>eye.lids.forEach(f=>f(ch<3?.015:.693)))
+ }
+ if(i===23)prof.h.rotation.x+=.119*sin(16*t)*exp(-t*3)
+ if(i===61||i===77||i===26)inserts.position.y+=.112*sin(11*t)*exp(-t*1.81)
+ if([24,37,66,73].includes(i))prof.h.rotation.x+=speech*.046
+ if(i===112||i===15||i===32)cam.rotation.z+=.027*sin(41*t)*exp(-3*t)
  R.setRenderTarget(rt);R.render(scene,cam);R.setRenderTarget(null);R.render(post,flat)}
 window.sceneReady=true

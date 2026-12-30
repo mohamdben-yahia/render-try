@@ -1,1535 +1,1535 @@
 1
-00:00:00,120 --> 00:00:01,761
+00:00:00,300 --> 00:00:01,951
 Et si tu pouvais arrêter le temps ?
 
 2
-00:00:01,866 --> 00:00:03,733
+00:00:01,996 --> 00:00:03,933
 Une minute entière, quand tu veux.
 
 3
-00:00:03,838 --> 00:00:04,911
+00:00:03,978 --> 00:00:05,229
 Tu appuies ici.
 
 4
-00:00:05,016 --> 00:00:06,682
+00:00:05,274 --> 00:00:06,785
 Regarde bien le café.
 
 5
-00:00:07,120 --> 00:00:08,458
+00:00:07,467 --> 00:00:08,646
 La tasse tombe.
 
 6
-00:00:08,563 --> 00:00:10,468
+00:00:08,691 --> 00:00:10,285
 Le café reste en l'air.
 
 7
-00:00:10,573 --> 00:00:12,403
+00:00:10,330 --> 00:00:12,201
 Ton prof aussi, d'ailleurs.
 
 8
-00:00:12,508 --> 00:00:14,628
+00:00:12,246 --> 00:00:14,211
 Là, il est en plein éternuement.
 
 9
-00:00:15,053 --> 00:00:18,549
+00:00:14,867 --> 00:00:17,722
 Franchement, tu lui rendrais service en avançant un peu le temps.
 
 10
-00:00:18,654 --> 00:00:21,014
+00:00:17,767 --> 00:00:19,842
 Sauf que ta montre possède un seul bouton.
 
 11
-00:00:21,453 --> 00:00:26,388
+00:00:20,533 --> 00:00:24,370
 Et ce soir, à dix-huit heures précises, quelqu'un va venir récupérer chaque seconde.
 
 12
-00:00:26,493 --> 00:00:28,158
+00:00:24,415 --> 00:00:26,101
 Ce quelqu'un, c'est toi.
 
 13
-00:00:28,587 --> 00:00:29,836
+00:00:26,767 --> 00:00:28,001
 Revenons au début.
 
 14
-00:00:29,941 --> 00:00:32,427
+00:00:28,046 --> 00:00:30,177
 Mardi matin, dans le bus quatorze.
 
 15
-00:00:32,532 --> 00:00:35,599
+00:00:30,222 --> 00:00:32,936
 Tu occupes ta place habituelle, juste au-dessus de la roue.
 
 16
-00:00:35,987 --> 00:00:38,902
+00:00:33,600 --> 00:00:35,733
 Chaque dos-d'âne te soulève de huit centimètres.
 
 17
-00:00:39,007 --> 00:00:39,978
+00:00:35,778 --> 00:00:36,881
 T'as mesuré.
 
 18
-00:00:40,083 --> 00:00:42,986
+00:00:36,926 --> 00:00:39,436
 C'est le seul truc que t'as retenu du cours de physique.
 
 19
-00:00:43,387 --> 00:00:45,923
+00:00:40,100 --> 00:00:42,020
 Ta petite sœur Lina t'envoie une photo.
 
 20
-00:00:46,028 --> 00:00:47,429
+00:00:42,065 --> 00:00:43,603
 Deux yeux en plastique.
 
 21
-00:00:47,534 --> 00:00:48,834
+00:00:43,648 --> 00:00:44,890
 Un bec orange.
 
 22
-00:00:48,939 --> 00:00:50,680
+00:00:44,935 --> 00:00:46,520
 Un corps en chaussette rouge.
 
 23
-00:00:51,120 --> 00:00:52,546
+00:00:47,200 --> 00:00:48,574
 Il s'appelle Maurice.
 
 24
-00:00:52,651 --> 00:00:54,443
+00:00:48,619 --> 00:00:50,351
 C'était ta chaussette de sport.
 
 25
-00:00:54,548 --> 00:00:57,236
+00:00:50,396 --> 00:00:52,824
 Tu reconnais le trou, juste au niveau du cœur.
 
 26
-00:00:57,653 --> 00:01:00,657
+00:00:53,500 --> 00:00:56,151
 Ce soir, Lina monte sur scène pour la première fois.
 
 27
-00:01:00,762 --> 00:01:02,983
+00:00:56,196 --> 00:00:58,281
 Elle te demande si tu seras au premier rang.
 
 28
-00:01:03,387 --> 00:01:05,052
+00:00:58,967 --> 00:01:00,655
 Tu lui réponds avec douze cœurs.
 
 29
-00:01:05,157 --> 00:01:09,524
+00:01:00,700 --> 00:01:04,183
 Elle te renvoie une photo de ton lit vide, prise le jour de son anniversaire.
 
 30
-00:01:09,920 --> 00:01:11,081
+00:01:04,867 --> 00:01:06,046
 Message reçu.
 
 31
-00:01:11,186 --> 00:01:13,773
+00:01:06,091 --> 00:01:08,296
 Cette fois, tu écris le mot en entier.
 
 32
-00:01:13,878 --> 00:01:14,585
+00:01:08,341 --> 00:01:09,277
 Promis.
 
 33
-00:01:14,690 --> 00:01:16,810
+00:01:09,322 --> 00:01:11,361
 Puis quelque chose vibre sous ta cuisse.
 
 34
-00:01:17,253 --> 00:01:20,181
+00:01:12,033 --> 00:01:14,361
 Entre deux sièges, une vieille montre en cuivre.
 
 35
-00:01:20,286 --> 00:01:21,359
+00:01:14,406 --> 00:01:15,620
 Pas de bracelet.
 
 36
-00:01:21,464 --> 00:01:22,650
+00:01:15,665 --> 00:01:16,861
 Un bouton bleu.
 
 37
-00:01:22,755 --> 00:01:24,156
+00:01:16,906 --> 00:01:18,296
 Une minute au cadran.
 
 38
-00:01:24,587 --> 00:01:26,366
+00:01:18,967 --> 00:01:20,655
 Monsieur Rivière remonte l'allée.
 
 39
-00:01:26,471 --> 00:01:29,550
+00:01:20,700 --> 00:01:23,405
 Cartable marron, lunettes rondes, gobelet brûlant.
 
 40
-00:01:29,655 --> 00:01:32,356
+00:01:23,450 --> 00:01:25,627
 Et son fameux parfum qui sent l'armoire humide.
 
 41
-00:01:32,787 --> 00:01:33,960
+00:01:26,300 --> 00:01:27,535
 Ton nez se plisse.
 
 42
-00:01:34,065 --> 00:01:35,176
+00:01:27,580 --> 00:01:28,794
 Le sien aussi.
 
 43
-00:01:35,281 --> 00:01:37,742
+00:01:28,839 --> 00:01:31,136
 Pour une fois, vous êtes d'accord sur un truc.
 
 44
-00:01:38,120 --> 00:01:40,215
+00:01:31,800 --> 00:01:33,720
 Le chauffeur passe le ralentisseur.
 
 45
-00:01:40,320 --> 00:01:41,986
+00:01:33,765 --> 00:01:35,331
 Huit centimètres pour toi.
 
 46
-00:01:42,091 --> 00:01:43,517
+00:01:35,376 --> 00:01:36,979
 Beaucoup plus pour le café.
 
 47
-00:01:43,622 --> 00:01:45,010
+00:01:37,024 --> 00:01:38,349
 Tu serres la montre.
 
 48
-00:01:45,453 --> 00:01:46,463
+00:01:39,000 --> 00:01:40,114
 Tout s'arrête.
 
 49
-00:01:46,568 --> 00:01:50,884
+00:01:40,159 --> 00:01:43,559
 Un filet de café dessine un magnifique point d'interrogation devant ton visage.
 
 50
-00:01:50,989 --> 00:01:52,554
+00:01:43,604 --> 00:01:45,225
 Tu n'entends plus le moteur.
 
 51
-00:01:52,987 --> 00:01:54,362
+00:01:45,900 --> 00:01:47,236
 Tu entends ton cœur.
 
 52
-00:01:54,467 --> 00:01:57,710
+00:01:47,281 --> 00:01:50,033
 Et le petit bruit humide de ta langue qui se décolle de ton palais.
 
 53
-00:01:58,120 --> 00:02:00,694
+00:01:50,700 --> 00:01:52,833
 Sur le cadran, cinquante-quatre secondes.
 
 54
-00:02:00,799 --> 00:02:02,288
+00:01:52,878 --> 00:01:54,333
 Les chiffres descendent.
 
 55
-00:02:02,393 --> 00:02:03,226
+00:01:54,378 --> 00:01:55,453
 Tu rappuies.
 
 56
-00:02:03,331 --> 00:02:04,391
+00:01:55,498 --> 00:01:56,629
 Aucun effet.
 
 57
-00:02:04,496 --> 00:02:05,973
+00:01:56,674 --> 00:01:58,166
 Tu vas devoir attendre.
 
 58
-00:02:06,387 --> 00:02:07,989
+00:01:58,833 --> 00:02:00,383
 Tu tends la main vers le gobelet.
 
 59
-00:02:08,094 --> 00:02:10,782
+00:02:00,428 --> 00:02:02,762
 Dès que tu le touches, il tombe dans ta paume.
 
 60
-00:02:10,887 --> 00:02:11,872
+00:02:02,807 --> 00:02:03,929
 Intéressant.
 
 61
-00:02:12,253 --> 00:02:14,336
+00:02:04,600 --> 00:02:06,585
 Tu récupères le café goutte par goutte.
 
 62
-00:02:14,441 --> 00:02:17,684
+00:02:06,630 --> 00:02:09,575
 Au bout de douze gouttes, tu décides que le sol aussi a soif.
 
 63
-00:02:18,120 --> 00:02:20,000
+00:02:10,267 --> 00:02:11,974
 Il reste le problème Rivière.
 
 64
-00:02:20,105 --> 00:02:23,866
+00:02:12,019 --> 00:02:14,974
 Il a les yeux fermés, les bras tendus et la bouche grande ouverte.
 
 65
-00:02:24,253 --> 00:02:26,336
+00:02:15,667 --> 00:02:17,577
 Tu hésites à lui mettre un biscuit dedans.
 
 66
-00:02:26,441 --> 00:02:27,740
+00:02:17,622 --> 00:02:19,040
 Tu es quelqu'un de bien.
 
 67
-00:02:27,845 --> 00:02:30,066
+00:02:19,085 --> 00:02:20,994
 Tu lui mets le biscuit dans la poche.
 
 68
-00:02:30,453 --> 00:02:31,097
+00:02:21,667 --> 00:02:22,512
 Trois.
 
 69
-00:02:31,202 --> 00:02:31,871
+00:02:22,557 --> 00:02:23,411
 Deux.
 
 70
-00:02:31,976 --> 00:02:32,544
+00:02:23,456 --> 00:02:24,198
 Un.
 
 71
-00:02:32,649 --> 00:02:33,898
+00:02:24,243 --> 00:02:25,494
 Le moteur hurle.
 
 72
-00:02:34,003 --> 00:02:35,227
+00:02:25,539 --> 00:02:26,827
 Le monde repart.
 
 73
-00:02:35,332 --> 00:02:37,667
+00:02:26,872 --> 00:02:28,994
 Ton prof termine enfin son éternuement.
 
 74
-00:02:38,053 --> 00:02:39,807
+00:02:29,667 --> 00:02:31,179
 Il regarde sa main vide.
 
 75
-00:02:39,912 --> 00:02:41,162
+00:02:31,224 --> 00:02:32,457
 Puis ton gobelet.
 
 76
-00:02:41,267 --> 00:02:42,529
+00:02:32,502 --> 00:02:33,679
 Puis la flaque.
 
 77
-00:02:42,634 --> 00:02:45,498
+00:02:33,724 --> 00:02:36,179
 Tu lui rends son café avec un sourire professionnel.
 
 78
-00:02:45,920 --> 00:02:46,758
+00:02:36,867 --> 00:02:37,796
 Merci.
 
 79
-00:02:46,863 --> 00:02:48,668
+00:02:37,841 --> 00:02:39,351
 Mais comment vous avez fait ça ?
 
 80
-00:02:48,773 --> 00:02:51,502
+00:02:39,396 --> 00:02:41,592
 Et pourquoi est-ce que j'ai un petit beurre dans ma veste ?
 
 81
-00:02:51,920 --> 00:02:53,359
+00:02:42,267 --> 00:02:43,585
 Tu hausses les épaules.
 
 82
-00:02:53,464 --> 00:02:56,543
+00:02:43,630 --> 00:02:46,325
 À cet instant, la montre crache un morceau de papier.
 
 83
-00:02:56,648 --> 00:02:58,869
+00:02:46,370 --> 00:02:48,427
 Oui, comme une caisse enregistreuse.
 
 84
-00:02:59,253 --> 00:03:01,399
+00:02:49,100 --> 00:02:51,038
 Le ticket indique une minute empruntée.
 
 85
-00:03:01,504 --> 00:03:03,990
+00:02:51,083 --> 00:02:53,390
 En dessous, il y a une ligne minuscule.
 
 86
-00:03:04,095 --> 00:03:05,508
+00:02:53,435 --> 00:02:54,881
 Tu la liras plus tard.
 
 87
-00:03:05,920 --> 00:03:09,327
+00:02:55,533 --> 00:02:58,185
 Exactement comme les conditions générales de ton téléphone.
 
 88
-00:03:09,432 --> 00:03:12,739
+00:02:58,230 --> 00:03:01,249
 La dernière fois, tu t'es abonné à des sonneries de tracteur.
 
 89
-00:03:13,120 --> 00:03:14,761
+00:03:01,933 --> 00:03:03,585
 Tu envoies un message à Sam.
 
 90
-00:03:14,866 --> 00:03:18,285
+00:03:03,630 --> 00:03:06,399
 Tu lui annonces que tu maîtrises désormais la quatrième dimension.
 
 91
-00:03:18,390 --> 00:03:20,094
+00:03:06,444 --> 00:03:07,964
 Il répond immédiatement.
 
 92
-00:03:20,520 --> 00:03:21,376
+00:03:08,633 --> 00:03:09,627
 Super.
 
 93
-00:03:21,481 --> 00:03:23,791
+00:03:09,672 --> 00:03:11,849
 Tu peux finir mon exercice de géométrie ?
 
 94
-00:03:23,896 --> 00:03:26,512
+00:03:11,894 --> 00:03:14,312
 Moi, je galère encore avec les deux premières.
 
 95
-00:03:26,920 --> 00:03:27,589
+00:03:14,967 --> 00:03:15,794
 Ah oui.
 
 96
-00:03:27,694 --> 00:03:28,893
+00:03:15,839 --> 00:03:17,090
 La géométrie.
 
 97
-00:03:28,998 --> 00:03:30,575
+00:03:17,135 --> 00:03:18,794
 Ton devoir est dans ton sac.
 
 98
-00:03:30,680 --> 00:03:33,848
+00:03:18,839 --> 00:03:21,785
 Plus précisément, la feuille sur laquelle tu devais le faire.
 
 99
-00:03:34,253 --> 00:03:36,954
+00:03:22,433 --> 00:03:24,751
 En classe, Rivière pose son cartable.
 
 100
-00:03:37,059 --> 00:03:38,409
+00:03:24,796 --> 00:03:26,186
 Il demande vos copies.
 
 101
-00:03:38,514 --> 00:03:41,202
+00:03:26,231 --> 00:03:28,436
 Tu sors ton crayon et ta nouvelle meilleure amie.
 
 102
-00:03:41,587 --> 00:03:42,331
+00:03:29,100 --> 00:03:29,556
 Clic.
 
 103
-00:03:42,436 --> 00:03:44,039
+00:03:29,601 --> 00:03:30,779
 La craie s'immobilise.
 
 104
-00:03:44,144 --> 00:03:45,608
+00:03:30,824 --> 00:03:32,298
 Tu traces un triangle.
 
 105
-00:03:45,713 --> 00:03:48,830
+00:03:32,343 --> 00:03:35,085
 Il te reste quarante secondes pour démontrer qu'il existe.
 
 106
-00:03:49,253 --> 00:03:51,272
+00:03:35,767 --> 00:03:37,501
 Tu termines à la dernière seconde.
 
 107
-00:03:51,377 --> 00:03:55,920
+00:03:37,546 --> 00:03:41,242
 Malheureusement, tu viens de démontrer que monsieur Rivière mesure quarante-deux kilomètres.
 
 108
-00:03:56,320 --> 00:03:57,847
+00:03:41,933 --> 00:03:43,353
 Deuxième tentative.
 
 109
-00:03:57,952 --> 00:03:59,353
+00:03:43,398 --> 00:03:44,862
 Tu retournes la feuille.
 
 110
-00:03:59,458 --> 00:04:00,985
+00:03:44,907 --> 00:03:46,381
 Troisième tentative.
 
 111
-00:04:01,090 --> 00:04:03,841
+00:03:46,426 --> 00:03:48,705
 Tu découvres enfin que l'énoncé est au verso.
 
 112
-00:04:04,253 --> 00:04:06,752
+00:03:49,367 --> 00:03:51,555
 Avec le café, ça fait quatre tickets.
 
 113
-00:04:06,857 --> 00:04:09,886
+00:03:51,600 --> 00:03:54,333
 Tu les ranges soigneusement dans ta trousse, sous le taille-crayon.
 
 114
-00:04:10,320 --> 00:04:12,188
+00:03:55,000 --> 00:03:56,753
 Rivière passe devant ta table.
 
 115
-00:04:12,293 --> 00:04:13,201
+00:03:56,798 --> 00:03:57,957
 Il s'arrête.
 
 116
-00:04:13,306 --> 00:04:14,682
+00:03:58,002 --> 00:03:59,420
 Il fixe la montre.
 
 117
-00:04:14,787 --> 00:04:16,869
+00:03:59,465 --> 00:04:01,411
 Sa main se referme sur sa manche.
 
 118
-00:04:17,253 --> 00:04:18,914
+00:04:02,067 --> 00:04:03,524
 Elle était entre deux sièges ?
 
 119
-00:04:19,019 --> 00:04:20,246
+00:04:03,569 --> 00:04:04,811
 Dans le quatorze ?
 
 120
-00:04:20,351 --> 00:04:23,023
+00:04:04,856 --> 00:04:07,042
 Dis-moi que tu n'as pas appuyé sur le bouton.
 
 121
-00:04:23,453 --> 00:04:24,841
+00:04:07,733 --> 00:04:09,135
 Tu voudrais lui dire non.
 
 122
-00:04:24,946 --> 00:04:29,225
+00:04:09,180 --> 00:04:12,570
 Malheureusement, un cinquième ticket est déjà en train de sortir de ta poche.
 
 123
-00:04:29,653 --> 00:04:34,133
+00:04:13,233 --> 00:04:16,672
 Tu viens d'utiliser une minute entière pour réfléchir à une réponse intelligente.
 
 124
-00:04:34,238 --> 00:04:36,699
+00:04:16,717 --> 00:04:19,098
 À la reprise, voici ce que tu trouves.
 
 125
-00:04:37,120 --> 00:04:39,437
+00:04:19,767 --> 00:04:21,968
 Ça dépend de votre définition du mot bouton.
 
 126
-00:04:39,853 --> 00:04:41,065
+00:04:22,600 --> 00:04:23,862
 Ton prof s'assoit.
 
 127
-00:04:41,170 --> 00:04:42,533
+00:04:23,907 --> 00:04:25,455
 Il retire ses lunettes.
 
 128
-00:04:42,638 --> 00:04:45,603
+00:04:25,500 --> 00:04:28,205
 Pour la première fois de ta vie, tu le vois chercher ses mots.
 
 129
-00:04:45,987 --> 00:04:47,425
+00:04:28,867 --> 00:04:30,249
 La sonnerie vous coupe.
 
 130
-00:04:47,530 --> 00:04:48,691
+00:04:30,294 --> 00:04:31,564
 Tout le monde sort.
 
 131
-00:04:48,796 --> 00:04:51,699
+00:04:31,609 --> 00:04:34,148
 Il te demande de revenir à midi avec tous les tickets.
 
 132
-00:04:52,120 --> 00:04:53,306
+00:04:34,800 --> 00:04:36,044
 Tu hoches la tête.
 
 133
-00:04:53,411 --> 00:04:55,266
+00:04:36,089 --> 00:04:37,738
 Cinq minutes, c'est rien.
 
 134
-00:04:55,371 --> 00:04:58,173
+00:04:37,783 --> 00:04:40,349
 Tu passes plus de temps à choisir une céréale le matin.
 
 135
-00:04:58,587 --> 00:05:01,312
+00:04:41,033 --> 00:04:43,194
 Lina t'envoie un vocal depuis les coulisses.
 
 136
-00:05:01,417 --> 00:05:03,058
+00:04:43,239 --> 00:04:44,796
 Sa voix est toute petite.
 
 137
-00:05:03,163 --> 00:05:05,207
+00:04:44,841 --> 00:04:46,694
 Tu montes le volume du téléphone.
 
 138
-00:05:05,587 --> 00:05:08,040
+00:04:47,367 --> 00:04:49,453
 Quand je regarde les sièges vides, ça va.
 
 139
-00:05:08,145 --> 00:05:10,494
+00:04:49,498 --> 00:04:51,833
 Mais après, il y aura des gens dans les sièges.
 
 140
-00:05:10,920 --> 00:05:12,308
+00:04:52,500 --> 00:04:53,874
 Tu connais le problème.
 
 141
-00:05:12,413 --> 00:05:17,183
+00:04:53,919 --> 00:04:58,049
 L'an dernier, pour ton exposé sur les volcans, tu as dit bonjour au vidéoprojecteur.
 
 142
-00:05:17,587 --> 00:05:19,341
+00:04:58,733 --> 00:05:00,449
 Tu lui proposes un code secret.
 
 143
-00:05:19,446 --> 00:05:23,017
+00:05:00,494 --> 00:05:03,727
 Si elle panique, tu lèveras discrètement le pouce depuis le premier rang.
 
 144
-00:05:23,453 --> 00:05:25,460
+00:05:04,400 --> 00:05:06,199
 Maurice répond par un pouce levé.
 
 145
-00:05:25,565 --> 00:05:27,294
+00:05:06,244 --> 00:05:08,088
 Enfin, par un bec levé.
 
 146
-00:05:27,399 --> 00:05:29,822
+00:05:08,133 --> 00:05:10,542
 C'est compliqué, l'anatomie d'une chaussette.
 
 147
-00:05:30,253 --> 00:05:33,774
+00:05:11,200 --> 00:05:14,185
 À la récré, tu décides d'utiliser ton don pour le bien commun.
 
 148
-00:05:33,879 --> 00:05:36,062
+00:05:14,230 --> 00:05:16,240
 Tu te fixes une règle très stricte.
 
 149
-00:05:36,453 --> 00:05:37,741
+00:05:16,900 --> 00:05:18,209
 Plus jamais pour toi.
 
 150
-00:05:37,846 --> 00:05:39,335
+00:05:18,254 --> 00:05:19,792
 Seulement les urgences.
 
 151
-00:05:39,440 --> 00:05:42,872
+00:05:19,837 --> 00:05:22,625
 À onze heures trois, la première urgence se présente à toi.
 
 152
-00:05:43,253 --> 00:05:46,749
+00:05:23,300 --> 00:05:26,211
 Sam vient d'envoyer sa déclaration d'amour à la mauvaise personne.
 
 153
-00:05:46,854 --> 00:05:49,189
+00:05:26,256 --> 00:05:28,359
 C'est parti dans le groupe des parents d'élèves.
 
 154
-00:05:49,587 --> 00:05:50,533
+00:05:29,033 --> 00:05:30,101
 Tu figes tout.
 
 155
-00:05:50,638 --> 00:05:52,304
+00:05:30,146 --> 00:05:31,731
 Tu cours à son téléphone.
 
 156
-00:05:52,409 --> 00:05:53,822
+00:05:31,776 --> 00:05:33,305
 Tu appuies sur supprimer.
 
 157
-00:05:53,927 --> 00:05:55,997
+00:05:33,350 --> 00:05:35,305
 Une fenêtre te propose deux options.
 
 158
-00:05:56,387 --> 00:05:57,724
+00:05:35,967 --> 00:05:37,275
 Supprimer pour moi.
 
 159
-00:05:57,829 --> 00:05:59,293
+00:05:37,320 --> 00:05:38,840
 Supprimer pour tous.
 
 160
-00:05:59,398 --> 00:06:00,887
+00:05:38,885 --> 00:05:40,396
 Tu choisis la deuxième.
 
 161
-00:06:00,992 --> 00:06:04,122
+00:05:40,441 --> 00:05:43,238
 Le petit cercle de chargement reste parfaitement immobile.
 
 162
-00:06:04,520 --> 00:06:05,454
+00:05:43,900 --> 00:05:44,931
 Évidemment.
 
 163
-00:06:05,559 --> 00:06:07,401
+00:05:44,976 --> 00:05:46,912
 Tu as également arrêté Internet.
 
 164
-00:06:07,506 --> 00:06:11,974
+00:05:46,957 --> 00:05:50,394
 Tu passes les cinquante secondes suivantes à regarder ce cercle avec beaucoup de respect.
 
 165
-00:06:12,387 --> 00:06:16,021
+00:05:51,067 --> 00:05:54,042
 Au redémarrage, trente-sept parents répondent avant la suppression.
 
 166
-00:06:16,126 --> 00:06:19,104
+00:05:54,087 --> 00:05:56,681
 La mère de Sam demande qui est cette fameuse princesse.
 
 167
-00:06:19,520 --> 00:06:20,858
+00:05:57,333 --> 00:05:58,679
 Deuxième urgence.
 
 168
-00:06:20,963 --> 00:06:23,701
+00:05:58,724 --> 00:06:01,105
 Un ballon fonce sur la maquette du club de sciences.
 
 169
-00:06:23,806 --> 00:06:24,841
+00:06:01,150 --> 00:06:02,290
 Tu interviens.
 
 170
-00:06:24,946 --> 00:06:26,574
+00:06:02,335 --> 00:06:03,911
 Six mois de travail sauvés.
 
 171
-00:06:26,987 --> 00:06:28,551
+00:06:04,567 --> 00:06:06,051
 Sept minutes au compteur.
 
 172
-00:06:28,656 --> 00:06:31,092
+00:06:06,096 --> 00:06:08,449
 Huit, quand tu rattrapes une pile d'assiettes.
 
 173
-00:06:31,197 --> 00:06:34,163
+00:06:08,494 --> 00:06:11,153
 Neuf, pour récupérer un ballon sur le toit-terrasse.
 
 174
-00:06:34,587 --> 00:06:37,186
+00:06:11,833 --> 00:06:14,188
 Dix, pour retrouver la clé de la terrasse.
 
 175
-00:06:37,291 --> 00:06:40,976
+00:06:14,233 --> 00:06:17,216
 Onze, pour redescendre avant que le surveillant te pose des questions.
 
 176
-00:06:41,387 --> 00:06:43,305
+00:06:17,900 --> 00:06:19,477
 Tu observes le chiffre onze.
 
 177
-00:06:43,410 --> 00:06:44,848
+00:06:19,522 --> 00:06:20,986
 C'est moche, onze.
 
 178
-00:06:44,953 --> 00:06:47,742
+00:06:21,031 --> 00:06:23,357
 On dirait deux frites abandonnées au fond du sachet.
 
 179
-00:06:48,187 --> 00:06:49,196
+00:06:24,033 --> 00:06:25,157
 Tu résistes.
 
 180
-00:06:49,301 --> 00:06:50,727
+00:06:25,202 --> 00:06:26,574
 Tu es responsable.
 
 181
-00:06:50,832 --> 00:06:51,905
+00:06:26,619 --> 00:06:27,805
 Tu es mature.
 
 182
-00:06:52,010 --> 00:06:55,291
+00:06:27,850 --> 00:06:30,342
 Tu as presque seize ans et tu sais prendre des décisions.
 
 183
-00:06:55,720 --> 00:06:56,300
+00:06:31,000 --> 00:06:31,762
 Bon.
 
 184
-00:06:56,405 --> 00:06:58,526
+00:06:31,807 --> 00:06:33,735
 Douze, c'est quand même plus joli.
 
 185
-00:06:58,920 --> 00:06:59,677
+00:06:34,400 --> 00:06:34,786
 Midi.
 
 186
-00:06:59,782 --> 00:07:01,536
+00:06:34,831 --> 00:06:36,412
 Tu vides ta trousse sur le bureau.
 
 187
-00:07:01,641 --> 00:07:04,821
+00:06:36,457 --> 00:06:39,088
 Rivière aligne les douze tickets comme les pièces d'un puzzle.
 
 188
-00:07:05,253 --> 00:07:06,742
+00:06:39,767 --> 00:06:41,270
 Il te prête ses lunettes.
 
 189
-00:07:06,847 --> 00:07:10,570
+00:06:41,315 --> 00:06:44,316
 Tu vois trois bureaux, six mains et une phrase qui te donne la nausée.
 
 190
-00:07:10,987 --> 00:07:13,359
+00:06:45,000 --> 00:06:47,096
 Remboursement automatique à dix-huit heures.
 
 191
-00:07:13,464 --> 00:07:14,890
+00:06:47,141 --> 00:06:48,568
 Durée équivalente.
 
 192
-00:07:14,995 --> 00:07:17,519
+00:06:48,613 --> 00:06:50,920
 Pendant ce temps, le titulaire est suspendu.
 
 193
-00:07:17,624 --> 00:07:19,101
+00:06:50,965 --> 00:06:52,429
 Tu relis le dernier mot.
 
 194
-00:07:19,520 --> 00:07:20,773
+00:06:53,100 --> 00:06:54,325
 Suspendu comment ?
 
 195
-00:07:20,878 --> 00:07:22,816
+00:06:54,370 --> 00:06:56,149
 Genre, exclu du collège ?
 
 196
-00:07:22,921 --> 00:07:26,263
+00:06:56,194 --> 00:06:59,307
 Parce que franchement, le mercredi, ça pourrait se négocier.
 
 197
-00:07:26,653 --> 00:07:28,805
+00:06:59,967 --> 00:07:01,970
 À dix-huit heures, tu vas te figer.
 
 198
-00:07:28,910 --> 00:07:31,105
+00:07:02,015 --> 00:07:03,951
 Pour les autres, la vie continue.
 
 199
-00:07:31,210 --> 00:07:34,156
+00:07:03,996 --> 00:07:06,294
 Pour toi, douze minutes vont disparaître.
 
 200
-00:07:34,587 --> 00:07:36,278
+00:07:06,967 --> 00:07:08,516
 Il dessine deux aiguilles.
 
 201
-00:07:36,383 --> 00:07:38,288
+00:07:08,561 --> 00:07:10,322
 La première indique dix-huit heures.
 
 202
-00:07:38,393 --> 00:07:40,665
+00:07:10,367 --> 00:07:12,451
 La seconde, dix-huit heures douze.
 
 203
-00:07:40,770 --> 00:07:43,508
+00:07:12,496 --> 00:07:14,812
 Entre les deux, il colorie tout en noir.
 
 204
-00:07:43,920 --> 00:07:45,422
+00:07:15,467 --> 00:07:16,896
 Ton téléphone s'allume.
 
 205
-00:07:45,527 --> 00:07:47,697
+00:07:16,941 --> 00:07:18,886
 C'est le programme de la fête de l'école.
 
 206
-00:07:47,802 --> 00:07:50,415
+00:07:18,931 --> 00:07:21,044
 Tu agrandis la troisième ligne avec deux doigts.
 
 207
-00:07:50,853 --> 00:07:52,279
+00:07:21,733 --> 00:07:23,079
 Dix-huit heures quatre.
 
 208
-00:07:52,384 --> 00:07:54,088
+00:07:23,124 --> 00:07:24,514
 Lina et Maurice.
 
 209
-00:07:54,193 --> 00:07:56,338
+00:07:24,559 --> 00:07:26,598
 Durée du numéro, six minutes.
 
 210
-00:07:56,443 --> 00:07:58,576
+00:07:26,643 --> 00:07:28,496
 Fin prévue à dix-huit heures dix.
 
 211
-00:07:58,987 --> 00:08:00,867
+00:07:29,167 --> 00:07:30,957
 Tu poses le programme sur le dessin.
 
 212
-00:08:00,972 --> 00:08:04,493
+00:07:31,002 --> 00:07:33,994
 Le prénom de ta sœur disparaît tout entier dans le rectangle noir.
 
 213
-00:08:04,920 --> 00:08:06,750
+00:07:34,667 --> 00:07:36,466
 Tu demandes si on peut payer maintenant.
 
 214
-00:08:06,855 --> 00:08:07,612
+00:07:36,511 --> 00:07:37,448
 Demain.
 
 215
-00:08:07,717 --> 00:08:08,891
+00:07:37,493 --> 00:07:38,809
 En plusieurs fois.
 
 216
-00:08:08,996 --> 00:08:09,993
+00:07:38,854 --> 00:07:39,966
 En liquide.
 
 217
-00:08:10,098 --> 00:08:11,057
+00:07:40,011 --> 00:07:41,133
 En biscuits.
 
 218
-00:08:11,162 --> 00:08:12,840
+00:07:41,178 --> 00:07:42,790
 Rivière secoue la tête.
 
 219
-00:08:13,253 --> 00:08:14,717
+00:07:43,467 --> 00:07:44,886
 Il remonte sa manche.
 
 220
-00:08:14,822 --> 00:08:19,441
+00:07:44,931 --> 00:07:48,655
 Sur son poignet, une petite marque ronde, exactement du diamètre de la montre.
 
 221
-00:08:19,853 --> 00:08:23,926
+00:07:49,333 --> 00:07:52,651
 La dernière fois que je l'ai utilisée, j'ai raté le premier mot de mon fils.
 
 222
-00:08:24,031 --> 00:08:25,431
+00:07:52,696 --> 00:07:54,096
 Il a dit tracteur.
 
 223
-00:08:25,853 --> 00:08:27,027
+00:07:54,767 --> 00:07:55,955
 Rivière sourit.
 
 224
-00:08:27,132 --> 00:08:30,514
+00:07:56,000 --> 00:07:58,835
 Il paraît que le deuxième mot de son fils était encore tracteur.
 
 225
-00:08:30,619 --> 00:08:32,424
+00:07:58,880 --> 00:08:00,548
 Il a eu une deuxième chance.
 
 226
-00:08:32,853 --> 00:08:34,330
+00:08:01,200 --> 00:08:02,601
 Tu retournes la montre.
 
 227
-00:08:34,435 --> 00:08:38,195
+00:08:02,646 --> 00:08:05,870
 Tu cherches une vis, un couvercle, un numéro de service client.
 
 228
-00:08:38,300 --> 00:08:39,916
+00:08:05,915 --> 00:08:07,592
 Il y a juste une inscription.
 
 229
-00:08:40,320 --> 00:08:41,506
+00:08:08,267 --> 00:08:09,399
 Non cessible.
 
 230
-00:08:41,611 --> 00:08:42,507
+00:08:09,444 --> 00:08:10,529
 D'accord.
 
 231
-00:08:42,612 --> 00:08:45,401
+00:08:10,574 --> 00:08:13,001
 Tu glisses quand même la montre dans la poche de Rivière.
 
 232
-00:08:45,506 --> 00:08:47,159
+00:08:13,046 --> 00:08:14,742
 Pour vérifier scientifiquement.
 
 233
-00:08:47,587 --> 00:08:49,126
+00:08:15,400 --> 00:08:16,875
 Elle réapparaît dans ta main.
 
 234
-00:08:49,231 --> 00:08:51,187
+00:08:16,920 --> 00:08:18,709
 Avec un ticket supplémentaire.
 
 235
-00:08:51,292 --> 00:08:52,479
+00:08:18,754 --> 00:08:20,024
 Frais de dossier.
 
 236
-00:08:52,584 --> 00:08:54,439
+00:08:20,069 --> 00:08:21,866
 Tu manques de tomber de ta chaise.
 
 237
-00:08:54,853 --> 00:08:56,582
+00:08:22,533 --> 00:08:24,092
 Ton prof éclate de rire.
 
 238
-00:08:56,687 --> 00:08:58,870
+00:08:24,137 --> 00:08:26,194
 Il vient d'écrire ça sur un bout de papier.
 
 239
-00:08:58,975 --> 00:09:01,247
+00:08:26,239 --> 00:08:28,564
 Très drôle, monsieur quarante-deux kilomètres.
 
 240
-00:09:01,653 --> 00:09:04,379
+00:08:29,233 --> 00:08:31,348
 Puis il te propose de filmer le spectacle.
 
 241
-00:09:04,484 --> 00:09:05,405
+00:08:31,393 --> 00:08:32,505
 C'est gentil.
 
 242
-00:09:05,510 --> 00:09:08,375
+00:08:32,550 --> 00:08:35,014
 Mais une vidéo ne peut pas lever le pouce à ta place.
 
 243
-00:09:08,787 --> 00:09:11,803
+00:08:35,667 --> 00:08:38,188
 Dans ta tête, tu vois Maurice dépasser du rideau.
 
 244
-00:09:11,908 --> 00:09:14,949
+00:08:38,233 --> 00:08:40,818
 Tu vois ta sœur chercher ton visage parmi tous les parents.
 
 245
-00:09:15,387 --> 00:09:16,522
+00:08:41,500 --> 00:08:42,744
 Elle va te trouver.
 
 246
-00:09:16,627 --> 00:09:18,041
+00:08:42,789 --> 00:08:44,179
 Assis au premier rang.
 
 247
-00:09:18,146 --> 00:09:19,307
+00:08:44,224 --> 00:08:45,512
 Les yeux ouverts.
 
 248
-00:09:19,412 --> 00:09:20,560
+00:08:45,557 --> 00:08:46,855
 Sans un sourire.
 
 249
-00:09:20,665 --> 00:09:22,710
+00:08:46,900 --> 00:08:48,762
 Sans même un clignement de paupière.
 
 250
-00:09:23,120 --> 00:09:24,634
+00:08:49,433 --> 00:08:50,964
 Tu imagines une solution.
 
 251
-00:09:24,739 --> 00:09:27,617
+00:08:51,009 --> 00:08:53,520
 À dix-sept heures cinquante-neuf, tu lèves le pouce.
 
 252
-00:09:27,722 --> 00:09:29,223
+00:08:53,565 --> 00:08:54,992
 Et tu le laisses comme ça.
 
 253
-00:09:29,653 --> 00:09:31,433
+00:08:55,667 --> 00:08:57,262
 Rivière te regarde faire.
 
 254
-00:09:31,538 --> 00:09:32,421
+00:08:57,307 --> 00:08:58,327
 Il attend.
 
 255
-00:09:32,526 --> 00:09:33,674
+00:08:58,372 --> 00:08:59,522
 Dix secondes.
 
 256
-00:09:33,779 --> 00:09:34,966
+00:08:59,567 --> 00:09:00,744
 Vingt secondes.
 
 257
-00:09:35,071 --> 00:09:38,402
+00:09:00,789 --> 00:09:03,651
 Au bout de trente, même toi, tu trouves ça inquiétant.
 
 258
-00:09:38,787 --> 00:09:40,023
+00:09:04,333 --> 00:09:05,503
 Nouveau vocal.
 
 259
-00:09:40,128 --> 00:09:41,567
+00:09:05,548 --> 00:09:06,920
 Tu l'écoutes deux fois.
 
 260
-00:09:41,672 --> 00:09:44,221
+00:09:06,965 --> 00:09:09,346
 La première, tu n'entends que la voix de Lina.
 
 261
-00:09:44,326 --> 00:09:46,295
+00:09:09,391 --> 00:09:11,161
 La deuxième, tu comprends.
 
 262
-00:09:46,720 --> 00:09:49,904
+00:09:11,833 --> 00:09:14,512
 Surtout, tu me fais le signe quand je dis le mot banane.
 
 263
-00:09:50,009 --> 00:09:52,108
+00:09:14,557 --> 00:09:16,790
 Sinon, je crois que tu te moques de moi.
 
 264
-00:09:52,520 --> 00:09:53,454
+00:09:17,467 --> 00:09:18,498
 Évidemment.
 
 265
-00:09:53,559 --> 00:09:54,960
+00:09:18,543 --> 00:09:20,035
 Il y a un mot de passe.
 
 266
-00:09:55,065 --> 00:09:57,702
+00:09:20,080 --> 00:09:22,405
 Tu as rendez-vous à dix-sept heures pour la répétition.
 
 267
-00:09:57,807 --> 00:09:59,309
+00:09:22,450 --> 00:09:23,914
 Va falloir lui dire.
 
 268
-00:09:59,720 --> 00:10:03,973
+00:09:24,567 --> 00:09:27,690
 À dix-sept heures, la salle des fêtes sent la poussière chaude et la gaufre.
 
 269
-00:10:04,078 --> 00:10:06,741
+00:09:27,735 --> 00:09:30,274
 Rivière t'a accompagné pour installer le projecteur.
 
 270
-00:10:07,120 --> 00:10:09,505
+00:09:30,933 --> 00:09:32,909
 Maurice t'accueille avec une révérence.
 
 271
-00:10:09,610 --> 00:10:12,916
+00:09:32,954 --> 00:09:35,344
 Son œil gauche se détache et roule sous un siège.
 
 272
-00:10:13,021 --> 00:10:15,053
+00:09:35,389 --> 00:09:37,075
 La répétition commence bien.
 
 273
-00:10:15,453 --> 00:10:16,652
+00:09:37,733 --> 00:09:38,968
 Tu ramasses l'œil.
 
 274
-00:10:16,757 --> 00:10:18,637
+00:09:39,013 --> 00:09:40,736
 Tu t'assois au bord de la scène.
 
 275
-00:10:18,742 --> 00:10:19,903
+00:09:40,781 --> 00:09:42,051
 Tu expliques tout.
 
 276
-00:10:20,008 --> 00:10:22,305
+00:09:42,096 --> 00:09:44,625
 Le café, les devoirs, les assiettes.
 
 277
-00:10:22,720 --> 00:10:24,777
+00:09:45,267 --> 00:09:47,029
 Tu pourrais t'arrêter à onze minutes.
 
 278
-00:10:24,882 --> 00:10:26,724
+00:09:47,074 --> 00:09:48,946
 Tu lui racontes aussi la douzième.
 
 279
-00:10:26,829 --> 00:10:29,114
+00:09:48,991 --> 00:09:51,094
 Celle que tu as prise pour faire un chiffre rond.
 
 280
-00:10:29,520 --> 00:10:30,719
+00:09:51,767 --> 00:09:52,946
 Long silence.
 
 281
-00:10:30,824 --> 00:10:33,373
+00:09:52,991 --> 00:09:55,307
 La chaussette te fixe avec l'œil qui lui reste.
 
 282
-00:10:33,478 --> 00:10:36,015
+00:09:55,352 --> 00:09:57,622
 Tu préférais quand c'était Rivière qui te jugeait.
 
 283
-00:10:36,453 --> 00:10:41,047
+00:09:58,267 --> 00:10:02,375
 Donc, tu pouvais arrêter le temps et t'as même pas trouvé cinq minutes pour venir répéter avec moi ?
 
 284
-00:10:41,453 --> 00:10:42,703
+00:10:03,000 --> 00:10:04,290
 Tu ouvres la bouche.
 
 285
-00:10:42,808 --> 00:10:43,994
+00:10:04,335 --> 00:10:05,577
 Tu la refermes.
 
 286
-00:10:44,099 --> 00:10:45,941
+00:10:05,622 --> 00:10:07,586
 Tu étais prêt à expliquer la physique.
 
 287
-00:10:46,046 --> 00:10:48,002
+00:10:07,631 --> 00:10:09,540
 T'avais rien préparé pour cette question.
 
 288
-00:10:48,387 --> 00:10:51,643
+00:10:10,200 --> 00:10:12,536
 Il reste cinquante et une minutes avant le prélèvement.
 
 289
-00:10:51,748 --> 00:10:53,716
+00:10:12,581 --> 00:10:14,416
 Tu poses la montre sur une chaise.
 
 290
-00:10:53,821 --> 00:10:55,601
+00:10:14,461 --> 00:10:16,148
 Tu retournes ton téléphone.
 
 291
-00:10:55,987 --> 00:10:57,455
+00:10:16,800 --> 00:10:18,248
 On peut commencer maintenant ?
 
 292
-00:10:57,560 --> 00:11:00,270
+00:10:18,293 --> 00:10:20,729
 Tu fais ton numéro et moi, je joue le public.
 
 293
-00:11:00,375 --> 00:11:02,033
+00:10:20,774 --> 00:10:22,368
 Même les parents qui toussent.
 
 294
-00:11:02,453 --> 00:11:03,526
+00:10:23,033 --> 00:10:24,259
 Lina accepte.
 
 295
-00:11:03,631 --> 00:11:07,240
+00:10:24,304 --> 00:10:27,407
 À la troisième phrase, tu tousses si bien qu'elle rate sa réplique.
 
 296
-00:11:07,345 --> 00:11:09,364
+00:10:27,452 --> 00:10:29,314
 Elle te lance Maurice à la figure.
 
 297
-00:11:09,787 --> 00:11:10,960
+00:10:29,967 --> 00:10:31,146
 Vous recommencez.
 
 298
-00:11:11,065 --> 00:11:11,898
+00:10:31,191 --> 00:10:32,229
 Une fois.
 
 299
-00:11:12,003 --> 00:11:12,861
+00:10:32,274 --> 00:10:33,340
 Deux fois.
 
 300
-00:11:12,966 --> 00:11:16,740
+00:10:33,385 --> 00:10:36,849
 La septième fois, Rivière vous demande si le public peut arrêter de tousser.
 
 301
-00:11:17,120 --> 00:11:21,486
+00:10:37,500 --> 00:10:40,883
 À travers le trou de la chaussette, un petit rond de lumière apparaît sur le mur.
 
 302
-00:11:21,591 --> 00:11:22,916
+00:10:40,928 --> 00:10:42,401
 Lina s'arrête net.
 
 303
-00:11:23,320 --> 00:11:24,020
+00:10:43,067 --> 00:10:43,912
 Attends.
 
 304
-00:11:24,125 --> 00:11:27,904
+00:10:43,957 --> 00:10:47,570
 Si tu bouges plus du tout, ça veut dire que je peux me servir de toi comme décor ?
 
 305
-00:11:28,320 --> 00:11:32,762
+00:10:48,233 --> 00:10:51,857
 Tout à coup, tu regrettes de lui avoir expliqué le fonctionnement exact de la montre.
 
 306
-00:11:32,867 --> 00:11:34,180
+00:10:51,902 --> 00:10:53,264
 Elle appelle Rivière.
 
 307
-00:11:34,285 --> 00:11:35,420
+00:10:53,309 --> 00:10:54,542
 Il adore l'idée.
 
 308
-00:11:35,853 --> 00:11:38,516
+00:10:55,200 --> 00:10:57,435
 Ils déplacent le projecteur derrière ton siège.
 
 309
-00:11:38,621 --> 00:11:40,464
+00:10:57,480 --> 00:10:59,157
 Ton ombre grimpe sur le rideau.
 
 310
-00:11:40,569 --> 00:11:42,474
+00:10:59,202 --> 00:11:00,935
 Ta tête fait deux mètres de large.
 
 311
-00:11:42,853 --> 00:11:44,494
+00:11:01,600 --> 00:11:03,131
 Rivière cherche du carton.
 
 312
-00:11:44,599 --> 00:11:46,719
+00:11:03,176 --> 00:11:05,029
 Lina découpe deux oreilles pointues.
 
 313
-00:11:46,824 --> 00:11:49,903
+00:11:05,074 --> 00:11:07,825
 Tu viens officiellement de décrocher le rôle du grand méchant loup.
 
 314
-00:11:50,320 --> 00:11:52,617
+00:11:08,500 --> 00:11:10,642
 Maurice, lui, joue le chevalier.
 
 315
-00:11:52,722 --> 00:11:58,060
+00:11:10,687 --> 00:11:14,651
 Il doit traverser une forêt, vaincre un monstre et récupérer la dernière banane du royaume.
 
 316
-00:11:58,453 --> 00:12:00,498
+00:11:15,333 --> 00:11:17,225
 Tu demandes comment tu vas faire le signe.
 
 317
-00:12:00,603 --> 00:12:02,193
+00:11:17,270 --> 00:11:18,790
 Lina prend ton poignet.
 
 318
-00:12:02,298 --> 00:12:04,746
+00:11:18,835 --> 00:11:21,040
 Elle place ton pouce juste devant la lumière.
 
 319
-00:12:05,187 --> 00:12:08,594
+00:11:21,700 --> 00:11:24,555
 Avec une feuille de carton trouée, elle cache l'ombre de ta main.
 
 320
-00:12:08,699 --> 00:12:11,185
+00:11:24,600 --> 00:11:26,851
 Quand elle tire la feuille, le pouce apparaît.
 
 321
-00:12:11,587 --> 00:12:12,508
+00:11:27,533 --> 00:11:28,546
 Tu comprends.
 
 322
-00:12:12,613 --> 00:12:14,342
+00:11:28,591 --> 00:11:30,342
 C'est elle qui choisira le moment.
 
 323
-00:12:14,447 --> 00:12:18,119
+00:11:30,387 --> 00:11:33,564
 Tu seras dans son spectacle, même si tu n'en vois pas une seconde.
 
 324
-00:12:18,520 --> 00:12:19,984
+00:11:34,233 --> 00:11:35,783
 Dix-sept heures cinquante-huit.
 
 325
-00:12:20,089 --> 00:12:21,553
+00:11:35,828 --> 00:11:37,234
 Les parents s'installent.
 
 326
-00:12:21,658 --> 00:12:23,942
+00:11:37,279 --> 00:11:39,403
 Tu sens un petit doigt se glisser dans ta main.
 
 327
-00:12:24,047 --> 00:12:25,120
+00:11:39,448 --> 00:11:40,570
 Il tremble.
 
 328
-00:12:25,520 --> 00:12:27,407
+00:11:41,233 --> 00:11:42,996
 Lina, j'ai la trouille aussi.
 
 329
-00:12:27,511 --> 00:12:30,639
+00:11:43,041 --> 00:11:45,514
 Tu sais ce que je fais quand j'ai peur de parler devant des gens ?
 
 330
-00:12:31,053 --> 00:12:31,628
+00:11:46,200 --> 00:11:46,972
 Oui.
 
 331
-00:12:31,733 --> 00:12:33,737
+00:11:47,017 --> 00:11:49,009
 Tu dis bonjour au vidéoprojecteur.
 
 332
-00:12:33,842 --> 00:12:35,158
+00:11:49,054 --> 00:11:50,472
 Maman a la vidéo.
 
 333
-00:12:35,263 --> 00:12:36,808
+00:11:50,517 --> 00:11:52,101
 Elle la montre à tout le monde.
 
 334
-00:12:37,187 --> 00:12:37,818
+00:11:52,767 --> 00:11:53,622
 Tu ris.
 
 335
-00:12:37,923 --> 00:12:39,159
+00:11:53,667 --> 00:11:55,001
 Tu prends la pose.
 
 336
-00:12:39,264 --> 00:12:41,006
+00:11:55,046 --> 00:11:56,844
 Le projecteur chauffe ta nuque.
 
 337
-00:12:41,111 --> 00:12:44,127
+00:11:56,889 --> 00:11:59,335
 Lina te chuchote quelque chose tout près de l'oreille.
 
 338
-00:12:44,520 --> 00:12:47,266
+00:12:00,000 --> 00:12:02,327
 Cette fois, c'est moi qui te garde ta place.
 
 339
-00:12:47,653 --> 00:12:48,650
+00:12:02,933 --> 00:12:04,075
 Dix-huit heures.
 
 340
-00:12:48,755 --> 00:12:50,030
+00:12:04,120 --> 00:12:05,399
 Un petit clic.
 
 341
-00:12:50,135 --> 00:12:51,359
+00:12:05,444 --> 00:12:06,733
 Tu fermes les yeux.
 
 342
-00:12:51,464 --> 00:12:53,685
+00:12:06,778 --> 00:12:08,927
 Quand tu les rouvres, toute la salle est debout.
 
 343
-00:12:54,120 --> 00:12:56,543
+00:12:09,600 --> 00:12:11,649
 Tu as deux oreilles en carton sur le crâne.
 
 344
-00:12:56,648 --> 00:12:58,364
+00:12:11,694 --> 00:12:13,261
 Un monsieur pleure de rire.
 
 345
-00:12:58,469 --> 00:13:00,135
+00:12:13,306 --> 00:12:15,066
 Ton pouce est couvert de paillettes.
 
 346
-00:13:00,520 --> 00:13:01,492
+00:12:15,733 --> 00:12:16,903
 Douze minutes.
 
 347
-00:13:01,597 --> 00:13:04,209
+00:12:16,948 --> 00:12:19,329
 Pour toi, même pas le temps d'une respiration.
 
 348
-00:13:04,314 --> 00:13:07,179
+00:12:19,374 --> 00:12:21,709
 Et sur la scène, le rideau est déjà fermé.
 
 349
-00:13:07,587 --> 00:13:08,849
+00:12:22,367 --> 00:12:23,574
 Tu cherches Lina.
 
 350
-00:13:08,954 --> 00:13:12,323
+00:12:23,619 --> 00:12:26,601
 Pendant une seconde, tu te demandes si elle a réussi à dire le mot.
 
 351
-00:13:12,428 --> 00:13:13,753
+00:12:26,646 --> 00:12:28,055
 Si elle a pu finir.
 
 352
-00:13:14,187 --> 00:13:16,130
+00:12:28,700 --> 00:12:30,453
 Une chaussette rouge te saute au cou.
 
 353
-00:13:16,235 --> 00:13:18,115
+00:12:30,498 --> 00:12:32,388
 Derrière, il y a ta sœur.
 
 354
-00:13:18,220 --> 00:13:21,274
+00:12:32,433 --> 00:12:34,907
 Elle parle tellement vite que tu comprends juste banane.
 
 355
-00:13:21,653 --> 00:13:23,647
+00:12:35,567 --> 00:12:37,329
 Rivière te tend son téléphone.
 
 356
-00:13:23,752 --> 00:13:25,279
+00:12:37,374 --> 00:12:38,848
 Il a filmé la scène.
 
 357
-00:13:25,384 --> 00:13:29,751
+00:12:38,893 --> 00:12:42,690
 Sur la vidéo, Maurice avance, tout petit, devant ton ombre immense.
 
 358
-00:13:30,187 --> 00:13:32,976
+00:12:43,367 --> 00:12:45,638
 Au milieu de la forêt, il oublie son texte.
 
 359
-00:13:33,081 --> 00:13:34,166
+00:12:45,683 --> 00:12:46,972
 Gros silence.
 
 360
-00:13:34,271 --> 00:13:37,224
+00:12:47,017 --> 00:12:49,648
 Puis tu entends la voix de Lina, sans la voix du chevalier.
 
 361
-00:13:37,653 --> 00:13:38,687
+00:12:50,300 --> 00:12:51,488
 Excusez-moi.
 
 362
-00:13:38,792 --> 00:13:40,953
+00:12:51,533 --> 00:12:53,581
 Mon grand frère est un peu lent ce soir.
 
 363
-00:13:41,058 --> 00:13:43,794
+00:12:53,626 --> 00:12:56,183
 Normalement, c'est lui qui doit me donner du courage.
 
 364
-00:13:44,187 --> 00:13:46,282
+00:12:56,833 --> 00:12:58,707
 Le public se met à lever le pouce.
 
 365
-00:13:46,387 --> 00:13:47,913
+00:12:58,752 --> 00:13:00,096
 D'abord une dame.
 
 366
-00:13:48,018 --> 00:13:49,091
+00:13:00,141 --> 00:13:01,336
 Puis une rangée.
 
 367
-00:13:49,196 --> 00:13:51,442
+00:13:01,381 --> 00:13:03,420
 Puis toute la salle, jusqu'au fond.
 
 368
-00:13:51,853 --> 00:13:53,267
+00:13:04,100 --> 00:13:05,399
 Lina dit banane.
 
 369
-00:13:53,372 --> 00:13:54,772
+00:13:05,444 --> 00:13:06,816
 Elle tire le carton.
 
 370
-00:13:54,877 --> 00:13:57,338
+00:13:06,861 --> 00:13:08,983
 Ton pouce géant apparaît au milieu des autres.
 
 371
-00:13:57,443 --> 00:13:59,324
+00:13:09,028 --> 00:13:10,705
 Et Maurice gagne son combat.
 
 372
-00:13:59,720 --> 00:14:02,320
+00:13:11,367 --> 00:13:13,361
 Tu regardes la vidéo une deuxième fois.
 
 373
-00:14:02,425 --> 00:14:05,138
+00:13:13,406 --> 00:13:15,768
 Cette fois, tu regardes uniquement ta sœur.
 
 374
-00:14:05,243 --> 00:14:06,871
+00:13:15,813 --> 00:13:17,388
 Elle a arrêté de trembler.
 
 375
-00:14:07,253 --> 00:14:10,446
+00:13:18,033 --> 00:13:20,768
 Le lendemain, dans le bus, tu rends la montre à Rivière.
 
 376
-00:14:10,551 --> 00:14:13,088
+00:13:20,813 --> 00:13:23,009
 Il la range dans une boîte avec un gros cadenas.
 
 377
-00:14:13,520 --> 00:14:16,422
+00:13:23,700 --> 00:13:26,138
 Au premier ralentisseur, ton téléphone vibre.
 
 378
-00:14:16,527 --> 00:14:17,853
+00:13:26,183 --> 00:13:27,546
 Une photo de Lina.
 
 379
-00:14:17,958 --> 00:14:19,270
+00:13:27,591 --> 00:13:28,879
 Une autre montre.
 
 380
-00:14:19,375 --> 00:14:20,561
+00:13:28,924 --> 00:13:30,111
 Et un message.
 
 381
-00:14:20,666 --> 00:14:22,761
+00:13:30,156 --> 00:13:32,175
 Tu crois que ça marche aussi le mercredi ?
 
 382
-00:14:23,187 --> 00:14:26,543
+00:13:32,833 --> 00:13:35,707
 Et toi, tu prendrais une minute si tu devais la rendre ce soir ?
 
 383
-00:14:26,648 --> 00:14:28,781
+00:13:35,752 --> 00:13:37,883
 Dis-moi ce que tu en ferais en commentaire.
 
 384
-00:14:28,886 --> 00:14:30,754
+00:13:37,928 --> 00:13:39,762
 Moi, j'ai une répétition.
