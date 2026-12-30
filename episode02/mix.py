@@ -4,7 +4,7 @@ import json,subprocess,sys
 # Use the project's licensed audio library locally. Only the finished mix goes into the render.
 library=Path(sys.argv[1])
 plan=json.loads(Path("plan.json").read_text())
-sr=24000
+sr=48000
 N=sum(r['frames'] for r in plan)*1600
 speech=np.zeros(N,np.float32)
 fx=speech.copy()
@@ -16,11 +16,16 @@ def put(channel,t,a,level):
 clips={p.stem:load(p) for p in (library/'sfx_synth').glob('*.wav')}
 cues=[]
 for i,r in enumerate(plan):
- t=r['start']/15
- dur=r['frames']/15
- a=load(Path('audio')/f'{i:03}.mp3')
- assert len(a)/sr+.1<dur
- put(speech,t+.12,a,min(1.24,.142/a.std()))
+ t=r['start']/30
+ dur=r['frames']/30
+ a=load(Path('henri')/f'{i:03}.mp3')
+ assert len(a)/sr+.2<dur
+ pitch={'Rivière':.84,'Sam':1.15,'Toi':1.07,'Lina':1.32}.get(r['role'])
+ if pitch:
+  shift=f'asetrate={sr}*{pitch:.6f},aresample={sr},atempo={1/pitch:.6f}'
+  processed=subprocess.run(['ffmpeg','-v','error','-f','f32le','-ar',str(sr),'-ac','1','-i','-','-af',shift,'-f','f32le','-'],input=a.tobytes(),capture_output=True,check=True)
+  a=np.frombuffer(processed.stdout,np.float32)[:len(a)]
+ put(speech,t+.20,a,1.)
  def cue(name,delay=.04,level=.158):
   cues.append([i,name,round(t+delay,3)])
   clip=clips[name]
@@ -45,25 +50,14 @@ for i,r in enumerate(plan):
  if i==16:
   for j in range(5):
    cue('boom',j*.904,.095);cue('boom',j*.904+.192,.045)
-bed=load(library/'music/bed-funny.mp3')
-# Separate music automation from dialogue and effects
-music=np.zeros(N,np.float32)
-for i in range(0,N,len(bed)-sr):
- part=bed[:N-i].copy()
- d=min(sr,len(part)//2)
- part[:d]*=np.linspace(0,1,d);part[-d:]*=np.linspace(1,0,d)
- put(music,i/sr,part,1)
-
-levels=[]
-for r in plan:
- i=r['id'];v=.085
- if 62<=i<=86 or 90<=i<=96 or 106<=i<120:v=.038
- if i in [1,15,16,17,32,39,53,70,91,92,111,112,118,119]:v=.001
- if i in [120,121,122,125]:v=.121
- levels.extend([(r['start']*1600,v),((r['start']+r['frames']-7)*1600,v)])
-music*=np.interp(np.arange(N),*zip(*levels))
-mix=.923*np.tanh((speech+music+fx)*1.15)
-mix[-sr:]*=np.linspace(1,0,sr)
-subprocess.run(['ffmpeg','-y','-v','error','-f','f32le','-ar',str(sr),'-ac','1','-i','-','-ar','48000','-b:a','160k','mix.m4a'],input=mix.astype('f').tobytes(),check=True)
+raw=speech+fx
+raw*=.98/max(.98,np.max(abs(raw)))
+seconds=N/sr
+# Same voice normalization and background levels as Episode 1.
+filters=(f"[0:a]loudnorm=I=-15:TP=-2:LRA=11,aresample=48000[words];"
+ f"[1:a]aresample=48000,pan=stereo|c0=c0|c1=c0,loudnorm=I=-31:TP=-4,"
+ f"afade=t=in:d=2,afade=t=out:st={seconds-4:.4f}:d=4[music];"
+ "[words][music]amix=inputs=2:duration=first:normalize=0[mix]")
+subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(sr),'-ac','2','-i','-','-stream_loop','-1','-i',str(library/'music/bed-funny.mp3'),'-filter_complex',filters,'-map','[mix]','-c:a','aac','-b:a','192k','-ar','48000','-t',str(seconds),'mix.m4a'],input=np.repeat(raw,2).tobytes(),check=True)
 Path('cues.json').write_text(json.dumps(cues))
-print(len(cues),len(mix)/sr)
+print(len(cues),seconds)

@@ -1,4 +1,4 @@
-name: Episode 02 - Final cut
+name: Episode 02 - Native 1080p30
 on:
   push:
     branches: [production/episode-02]
@@ -9,7 +9,7 @@ permissions:
 jobs:
   master:
     runs-on: ubuntu-24.04
-    timeout-minutes: 35
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
         with:
@@ -39,7 +39,7 @@ jobs:
           sha256sum episode-02.mp4 > SHA256SUMS
       - uses: actions/upload-artifact@v4
         with:
-          name: episode-02
+          name: episode-02-native
           path: episode02/delivery/
           compression-level: 0
           retention-days: 14
