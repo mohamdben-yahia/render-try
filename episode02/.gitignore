@@ -1,7 +1,12 @@
-node_modules/
 __pycache__/
 preview*.jpg
 *.log
 *.mp4
 outputs/
 node_modules
+audio/
+episode.ass
+edit.txt
+rushes/
+review.jpg
+delivery/

@@ -1,0 +1,11 @@
+Musique · Adventure theme #3 — BloodPixelHero
+https://freesound.org/people/BloodPixelHero/sounds/612084/
+Licence CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+Extrait bouclé, niveau et fondus adaptés au montage.
+
+Voix · Piper fr_FR-siwis-medium, narration synthétique française.
+Corpus SIWIS French Speech Synthesis Database · CC BY 4.0
+https://datashare.is.ed.ac.uk/handle/10283/2353
+https://huggingface.co/rhasspy/piper-voices/tree/main/fr/fr_FR/siwis/medium
+
+Animation · Three.js (MIT) · https://threejs.org
