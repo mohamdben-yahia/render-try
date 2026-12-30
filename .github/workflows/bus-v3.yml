@@ -1,0 +1,68 @@
+name: Episode 2 • Bus V3 • 1080p30
+on:
+  push:
+    branches: [production/episode-02]
+    paths: ['episode02/v3/**','.github/workflows/bus-v3.yml']
+permissions:
+  contents: read
+jobs:
+  frames:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        take: [0,1,2,3,4,5,6,7,8,9]
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Install renderer
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          cd episode02
+          npm ci --ignore-scripts
+      - name: Render 90 native frames
+        working-directory: episode02
+        run: node v3/render.mjs ${{ matrix.take }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: take-${{ matrix.take }}
+          path: episode02/take*.mp4
+          retention-days: 2
+          if-no-files-found: error
+  master:
+    runs-on: ubuntu-24.04
+    needs: frames
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: take-*
+          path: takes
+          merge-multiple: true
+      - name: Mix and verify
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          for n in {0..9}; do echo "file 'takes/take$n.mp4'" >> list.txt; done
+          mkdir final
+          ffmpeg -v error -f concat -safe 0 -i list.txt -i episode02/v3/mix.m4a -map 0:v -map 1:a -c copy -movflags +faststart final/Bus-V3.mp4
+          cd final
+          ffprobe -v error -show_streams -of json Bus-V3.mp4 > streams.json
+          python3 - <<'PY'
+          import json
+          v,a=json.load(open('streams.json'))['streams']
+          assert (v['width'],v['height'],v['avg_frame_rate'],int(v['nb_frames']))==(1920,1080,'30/1',900)
+          assert float(v['duration'])==30 and abs(float(a['duration'])-30)<.03 and a['channels']==2
+          PY
+          ffmpeg -v error -xerror -i Bus-V3.mp4 -f null -
+          sha256sum Bus-V3.mp4 > SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Bus-V3
+          path: final/
+          retention-days: 14
