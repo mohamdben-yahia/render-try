@@ -1,0 +1,21 @@
+name: Episode 02
+on:
+  push:
+    branches: [production/episode-02]
+    paths: ['episode02/**','.github/workflows/episode02.yml']
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: cd episode02 && npm ci --ignore-scripts && node render.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: camera-test
+          path: episode02/preview*.jpg
+          retention-days: 1
